@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
+  <title>Your Name — Engineering Student & Developer | React · IoT · AI</title>
+  <meta name="description"
+    content="3rd-year Computer Engineering student specialising in React, IoT with ESP32, and AI/ML systems. Building internship-ready, production-quality software." />
+  <meta name="keywords"
+    content="engineering student, React developer, IoT, ESP32, AI, Machine Learning, portfolio, internship" />
+  <meta name="author" content="Your Name" />
+  <meta name="theme-color" content="#020408" />
+
+  <!-- Open Graph (LinkedIn, WhatsApp, Slack previews) -->
+  <meta property="og:title" content="Your Name — Engineering Portfolio" />
+  <meta property="og:description"
+    content="React · IoT · AI — Building smart systems at the intersection of software and hardware." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourportfolio.vercel.app" />
+  <!-- P2 Fix: og:image so LinkedIn/WhatsApp previews show something instead of blank -->
+  <!-- Run: npx playwright screenshot https://yourportfolio.vercel.app public/og-image.png --full-page=false -->
+  <meta property="og:image" content="https://yourportfolio.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Your Name — Engineering Portfolio" />
+  <meta name="twitter:description" content="React · IoT · AI developer portfolio" />
+  <meta name="twitter:image" content="https://yourportfolio.vercel.app/og-image.png" />
+
+  <!-- P3 Fix: removed Google Fonts preconnects — fonts are now self-hosted via fontsource -->
+  <!-- No more render-blocking cross-origin requests -->
+</head>
+
+<body>
+  <!-- Accessibility: skip to main content for keyboard/screen-reader users -->
+  <a href="#main-content" style="
+        position:fixed;top:-100px;left:1rem;z-index:10000;
+        padding:0.5rem 1rem;background:#00e5ff;color:#020408;
+        border-radius:6px;font-weight:700;transition:top 0.2s;
+      " onfocus="this.style.top='1rem'" onblur="this.style.top='-100px'">
+    Skip to content
+  </a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
